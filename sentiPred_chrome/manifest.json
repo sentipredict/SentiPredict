@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "SentiPredict",
+  "version": "1.0.0",
+  "description": "AI-powered predictions for Polymarket events",
+  
+  "icons": {
+    "16": "imgs/favicon.png",
+    "48": "imgs/favicon.png",
+    "128": "imgs/favicon.png"
+  },
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "imgs/favicon.png",
+      "48": "imgs/favicon.png",
+      "128": "imgs/favicon.png"
+    },
+    "default_title": "SentiPredict - AI Market Analysis"
+  },
+  
+  "permissions": ["activeTab", "tabs", "storage"],
+  
+  "host_permissions": [
+    "https://polymarket.com/*",
+    "https://sentipredict.xyz/*",
+    "https://gamma-api.polymarket.com/*"
+  ]
+}
